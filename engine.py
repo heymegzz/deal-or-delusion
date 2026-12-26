@@ -244,7 +244,7 @@ def decide(rows, x, agent):
                 offer=winner,
                 price=checkout(winner, x),
                 trace=trace,
-                reason=f'Best feasible match by {x.preference}. Arrives in {winner["days"]} days. Future rewards excluded.',
+                reason=f'Best feasible match by {x.preference}. Delivery in {winner['days']} day{'s' if winner['days'] != 1 else ''}. Future rewards excluded.',
             )
     return Decision(
         action="abstain",

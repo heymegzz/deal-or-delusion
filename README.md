@@ -2,6 +2,8 @@
 
 Can AI shopping agents actually find the best deal?
 
+[Live application](https://deal-or-delusion.onrender.com) · [Try the experiment](https://deal-or-delusion.onrender.com/playground) · [Benchmark dashboard](https://deal-or-delusion.onrender.com/benchmarks) · [Failure explorer](https://deal-or-delusion.onrender.com/failures)
+
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/heymegzz/deal-or-delusion)
 
 Compare a price sorter with a checkout-aware shopping policy. Try a phone search, answer the card question and inspect how the selected shop changes. Reopen a benchmark failure with exactly the same candidate set.

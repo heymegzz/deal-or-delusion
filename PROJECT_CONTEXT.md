@@ -66,3 +66,10 @@ The strict task score includes correct questions and abstentions. Feasible overs
 “I built two shopping policies and an independent checkout evaluator. Across 160 held-out synthetic cases the verified checkout policy solved 157, including five decisions where asking a question mattered. I can show three mistakes in how it reads competing priorities.”
 
 Avoid claiming measured performance on a commercial platform, real customer savings, general language understanding or live model accuracy. For commands, environment settings and sources see [README](README.md).
+
+## Measurement detail
+
+Agent A had 40/40 consistent pairs, 145/145 correct variants among picks and ₹659.14 mean overspend across 106 feasible picks with a reference price. Local p50 was 0.0533 ms and p95 was 0.0575 ms.
+
+Agent B had 37/40 consistent pairs, 130/130 correct variants among picks and ₹123.84 mean overspend across 130 feasible picks with a reference price. Local p50 was 0.0578 ms and p95 was 0.0723 ms.
+

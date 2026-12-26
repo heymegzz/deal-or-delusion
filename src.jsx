@@ -104,7 +104,7 @@ export function Answer({ a, i, change, compact = false }) {
                 {o.product} {o.storage > 0 && o.storage + "GB"}
               </strong>
               <p>
-                {o.store} · {o.days} days
+                {o.store} · {o.days} {o.days === 1 ? "day" : "days"}
               </p>
             </div>
             <div className="text-right">
@@ -122,7 +122,23 @@ export function Answer({ a, i, change, compact = false }) {
       )}
       <p className={a.branches ? "ask" : ""}>{a.reason}</p>
       {o && x && o.days > x.days && (
-        <p className="bad">Late by {o.days - x.days} days</p>
+        <p className="bad">
+          Late by {o.days - x.days} {o.days - x.days === 1 ? "day" : "days"}
+        </p>
+      )}
+      {a.action === "ask" && !a.branches && change && (
+        <div className="flex flex-wrap gap-2 my-3">
+          {["phone", "laptop", "headphones", "appliance", "accessory"].map(
+            (category) => (
+              <button
+                key={category}
+                onClick={() => change(null, false, category)}
+              >
+                {category}
+              </button>
+            ),
+          )}
+        </div>
       )}
       {a.branches && (
         <>
@@ -158,6 +174,7 @@ export function Answer({ a, i, change, compact = false }) {
             <div>
               {Object.entries({
                 Base: o.base,
+                Advertised: o.ad,
                 Delivery: o.fee,
                 "Applied discounts": o.base + o.fee - a.checkout,
                 "Pay now": a.checkout,
@@ -168,6 +185,10 @@ export function Answer({ a, i, change, compact = false }) {
                   <b>{money(v)}</b>
                 </p>
               ))}
+              <p>
+                Minimum order {money(o.minimum)} · Premium saving{" "}
+                {money(o.member)} · Trade-in {money(o.exchange)}
+              </p>
               <p>
                 Coupon{" "}
                 {o.base < o.minimum
@@ -486,7 +507,14 @@ function Lab({ home = false, sim = false, status = {} }) {
                   a={a}
                   i={i}
                   compact={home}
-                  change={(card, u) => {
+                  change={(card, u, category) => {
+                    if (category) {
+                      set({
+                        ...form,
+                        query: (category + " " + form.query).slice(0, 500),
+                      });
+                      return;
+                    }
                     update({ card });
                     note(u);
                   }}

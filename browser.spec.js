@@ -50,3 +50,18 @@ for (const width of [1440, 390]) {
     expect(errors).toEqual([]);
   });
 }
+
+test("trace, counterfactual and failure replay", async ({ page }) => {
+  await page.goto("/counterfactual");
+  await expect(page.locator(".smart .amount")).toContainText("17,136");
+  await page.locator("select").nth(1).selectOption("none");
+  await expect(page.locator(".smart .amount")).toContainText("18,718");
+  await page.locator(".smart summary").click();
+  await expect(page.locator(".smart details")).toContainText("18,718");
+  await page.goto("/failures");
+  await page.getByRole("searchbox").fill("04-01-1");
+  await page.locator("summary").first().click();
+  await page.locator('a[href^="/playground?"]').click();
+  await expect(page.locator("main")).toContainText("04-01-1");
+  await expect(page.locator(".smart .amount")).toBeVisible();
+});

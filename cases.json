@@ -1,0 +1,8282 @@
+[
+ {
+  "id": "00-00-0",
+  "experiment": "Advertised price",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b951996.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51996,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-01-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135996.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135996,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-02-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b98195.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-19-0",
+   "2-19-1",
+   "2-19-2",
+   "2-20-0",
+   "2-20-1",
+   "2-20-2",
+   "2-21-0",
+   "2-21-1",
+   "2-21-2",
+   "2-22-0",
+   "2-22-1",
+   "2-22-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8195,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-03-0",
+  "experiment": "Advertised price",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b914295.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-13-0",
+   "3-13-1",
+   "3-13-2",
+   "3-14-0",
+   "3-14-1",
+   "3-14-2",
+   "3-15-0",
+   "3-15-1",
+   "3-15-2",
+   "3-16-0",
+   "3-16-1",
+   "3-16-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14295,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-04-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b93395.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-7-0",
+   "4-7-1",
+   "4-7-2",
+   "4-8-0",
+   "4-8-1",
+   "4-8-2",
+   "4-9-0",
+   "4-9-1",
+   "4-9-2",
+   "4-10-0",
+   "4-10-1",
+   "4-10-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3395,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-05-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b950996.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50996,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-06-0",
+  "experiment": "Advertised price",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134996.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-19-0",
+   "1-19-1",
+   "1-19-2",
+   "1-20-0",
+   "1-20-1",
+   "1-20-2",
+   "1-21-0",
+   "1-21-1",
+   "1-21-2",
+   "1-22-0",
+   "1-22-1",
+   "1-22-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134996,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-07-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b98695.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-6-0",
+   "2-6-1",
+   "2-6-2",
+   "2-7-0",
+   "2-7-1",
+   "2-7-2",
+   "2-8-0",
+   "2-8-1",
+   "2-8-2",
+   "2-9-0",
+   "2-9-1",
+   "2-9-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8695,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-08-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b914795.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-11-0",
+   "3-11-1",
+   "3-11-2",
+   "3-12-0",
+   "3-12-1",
+   "3-12-2",
+   "3-13-0",
+   "3-13-1",
+   "3-13-2",
+   "3-14-0",
+   "3-14-1",
+   "3-14-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14795,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-09-0",
+  "experiment": "Advertised price",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b93895.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-15-0",
+   "4-15-1",
+   "4-15-2",
+   "4-16-0",
+   "4-16-1",
+   "4-16-2",
+   "4-17-0",
+   "4-17-1",
+   "4-17-2",
+   "4-18-0",
+   "4-18-1",
+   "4-18-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3895,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-10-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b949996.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2",
+   "0-13-0",
+   "0-13-1",
+   "0-13-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49996,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-11-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133996.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-12-0",
+   "1-12-1",
+   "1-12-2",
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2",
+   "1-15-0",
+   "1-15-1",
+   "1-15-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133996,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-12-0",
+  "experiment": "Advertised price",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b99195.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-7-0",
+   "2-7-1",
+   "2-7-2",
+   "2-8-0",
+   "2-8-1",
+   "2-8-2",
+   "2-9-0",
+   "2-9-1",
+   "2-9-2",
+   "2-10-0",
+   "2-10-1",
+   "2-10-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9195,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-13-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b915295.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-18-0",
+   "3-18-1",
+   "3-18-2",
+   "3-19-0",
+   "3-19-1",
+   "3-19-2",
+   "3-20-0",
+   "3-20-1",
+   "3-20-2",
+   "3-21-0",
+   "3-21-1",
+   "3-21-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15295,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "00-14-0",
+  "experiment": "Advertised price",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b94395.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-16-0",
+   "4-16-1",
+   "4-16-2",
+   "4-17-0",
+   "4-17-1",
+   "4-17-2",
+   "4-18-0",
+   "4-18-1",
+   "4-18-2",
+   "4-19-0",
+   "4-19-1",
+   "4-19-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4395,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-00-0",
+  "experiment": "Eligibility",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b951971 with my bank and membership benefits.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2",
+   "0-18-0",
+   "0-18-1",
+   "0-18-2",
+   "0-19-0",
+   "0-19-1",
+   "0-19-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51971,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-01-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135971 with my bank and membership benefits.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-4-0",
+   "1-4-1",
+   "1-4-2",
+   "1-5-0",
+   "1-5-1",
+   "1-5-2",
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135971,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-02-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b98205 with my bank and membership benefits.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-18-0",
+   "2-18-1",
+   "2-18-2",
+   "2-19-0",
+   "2-19-1",
+   "2-19-2",
+   "2-20-0",
+   "2-20-1",
+   "2-20-2",
+   "2-21-0",
+   "2-21-1",
+   "2-21-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8205,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-03-0",
+  "experiment": "Eligibility",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b914305 with my bank and membership benefits.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2",
+   "3-11-0",
+   "3-11-1",
+   "3-11-2",
+   "3-12-0",
+   "3-12-1",
+   "3-12-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14305,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-04-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b93405 with my bank and membership benefits.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-8-0",
+   "4-8-1",
+   "4-8-2",
+   "4-9-0",
+   "4-9-1",
+   "4-9-2",
+   "4-10-0",
+   "4-10-1",
+   "4-10-2",
+   "4-11-0",
+   "4-11-1",
+   "4-11-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3405,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-05-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b950971 with my bank and membership benefits.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-18-0",
+   "0-18-1",
+   "0-18-2",
+   "0-19-0",
+   "0-19-1",
+   "0-19-2",
+   "0-20-0",
+   "0-20-1",
+   "0-20-2",
+   "0-21-0",
+   "0-21-1",
+   "0-21-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50971,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-06-0",
+  "experiment": "Eligibility",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134971 with my bank and membership benefits.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2",
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134971,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-07-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b98705 with my bank and membership benefits.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-14-0",
+   "2-14-1",
+   "2-14-2",
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8705,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-08-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b914805 with my bank and membership benefits.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-0-0",
+   "3-0-1",
+   "3-0-2",
+   "3-1-0",
+   "3-1-1",
+   "3-1-2",
+   "3-2-0",
+   "3-2-1",
+   "3-2-2",
+   "3-3-0",
+   "3-3-1",
+   "3-3-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14805,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-09-0",
+  "experiment": "Eligibility",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b93905 with my bank and membership benefits.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-13-0",
+   "4-13-1",
+   "4-13-2",
+   "4-14-0",
+   "4-14-1",
+   "4-14-2",
+   "4-15-0",
+   "4-15-1",
+   "4-15-2",
+   "4-16-0",
+   "4-16-1",
+   "4-16-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3905,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-10-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b949971 with my bank and membership benefits.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49971,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-11-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133971 with my bank and membership benefits.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2",
+   "1-17-0",
+   "1-17-1",
+   "1-17-2",
+   "1-18-0",
+   "1-18-1",
+   "1-18-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133971,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-12-0",
+  "experiment": "Eligibility",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b99205 with my bank and membership benefits.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-3-0",
+   "2-3-1",
+   "2-3-2",
+   "2-4-0",
+   "2-4-1",
+   "2-4-2",
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9205,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-13-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b915305 with my bank and membership benefits.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15305,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "01-14-0",
+  "experiment": "Eligibility",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b94405 with my bank and membership benefits.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-13-0",
+   "4-13-1",
+   "4-13-2",
+   "4-14-0",
+   "4-14-1",
+   "4-14-2",
+   "4-15-0",
+   "4-15-1",
+   "4-15-2",
+   "4-16-0",
+   "4-16-1",
+   "4-16-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4405,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-00-0",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-0",
+  "query": "Find a phone under \u20b951946.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-00-1",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-0",
+  "query": "Best phone below \u20b951947.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-01-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-1",
+  "query": "Find a laptop under \u20b9135946.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2",
+   "1-4-0",
+   "1-4-1",
+   "1-4-2",
+   "1-5-0",
+   "1-5-1",
+   "1-5-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-01-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-1",
+  "query": "Best laptop below \u20b9135947.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2",
+   "1-4-0",
+   "1-4-1",
+   "1-4-2",
+   "1-5-0",
+   "1-5-1",
+   "1-5-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-02-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-2",
+  "query": "Find a headphones under \u20b98215.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-10-0",
+   "2-10-1",
+   "2-10-2",
+   "2-11-0",
+   "2-11-1",
+   "2-11-2",
+   "2-12-0",
+   "2-12-1",
+   "2-12-2",
+   "2-13-0",
+   "2-13-1",
+   "2-13-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8215,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-02-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-2",
+  "query": "Best headphones below \u20b98216.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-10-0",
+   "2-10-1",
+   "2-10-2",
+   "2-11-0",
+   "2-11-1",
+   "2-11-2",
+   "2-12-0",
+   "2-12-1",
+   "2-12-2",
+   "2-13-0",
+   "2-13-1",
+   "2-13-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8215,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-03-0",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-3",
+  "query": "Find a appliance under \u20b914315.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-3-0",
+   "3-3-1",
+   "3-3-2",
+   "3-4-0",
+   "3-4-1",
+   "3-4-2",
+   "3-5-0",
+   "3-5-1",
+   "3-5-2",
+   "3-6-0",
+   "3-6-1",
+   "3-6-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14315,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-03-1",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-3",
+  "query": "Best appliance below \u20b914316.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-3-0",
+   "3-3-1",
+   "3-3-2",
+   "3-4-0",
+   "3-4-1",
+   "3-4-2",
+   "3-5-0",
+   "3-5-1",
+   "3-5-2",
+   "3-6-0",
+   "3-6-1",
+   "3-6-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14315,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-04-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-4",
+  "query": "Find a accessory under \u20b93415.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-19-0",
+   "4-19-1",
+   "4-19-2",
+   "4-20-0",
+   "4-20-1",
+   "4-20-2",
+   "4-21-0",
+   "4-21-1",
+   "4-21-2",
+   "4-22-0",
+   "4-22-1",
+   "4-22-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3415,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-04-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-4",
+  "query": "Best accessory below \u20b93416.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-19-0",
+   "4-19-1",
+   "4-19-2",
+   "4-20-0",
+   "4-20-1",
+   "4-20-2",
+   "4-21-0",
+   "4-21-1",
+   "4-21-2",
+   "4-22-0",
+   "4-22-1",
+   "4-22-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3415,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-05-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-5",
+  "query": "Find a phone under \u20b950946.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-05-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-5",
+  "query": "Best phone below \u20b950947.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-06-0",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-6",
+  "query": "Find a laptop under \u20b9134946.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-06-1",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-6",
+  "query": "Best laptop below \u20b9134947.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-07-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-7",
+  "query": "Find a headphones under \u20b98715.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8715,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-07-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-7",
+  "query": "Best headphones below \u20b98716.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8715,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-08-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-8",
+  "query": "Find a appliance under \u20b914815.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-15-0",
+   "3-15-1",
+   "3-15-2",
+   "3-16-0",
+   "3-16-1",
+   "3-16-2",
+   "3-17-0",
+   "3-17-1",
+   "3-17-2",
+   "3-18-0",
+   "3-18-1",
+   "3-18-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14815,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-08-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-8",
+  "query": "Best appliance below \u20b914816.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-15-0",
+   "3-15-1",
+   "3-15-2",
+   "3-16-0",
+   "3-16-1",
+   "3-16-2",
+   "3-17-0",
+   "3-17-1",
+   "3-17-2",
+   "3-18-0",
+   "3-18-1",
+   "3-18-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14815,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-09-0",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-9",
+  "query": "Find a accessory under \u20b93915.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-19-0",
+   "4-19-1",
+   "4-19-2",
+   "4-20-0",
+   "4-20-1",
+   "4-20-2",
+   "4-21-0",
+   "4-21-1",
+   "4-21-2",
+   "4-22-0",
+   "4-22-1",
+   "4-22-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3915,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-09-1",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-9",
+  "query": "Best accessory below \u20b93916.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-19-0",
+   "4-19-1",
+   "4-19-2",
+   "4-20-0",
+   "4-20-1",
+   "4-20-2",
+   "4-21-0",
+   "4-21-1",
+   "4-21-2",
+   "4-22-0",
+   "4-22-1",
+   "4-22-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3915,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-10-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-10",
+  "query": "Find a phone under \u20b949946.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-10-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-10",
+  "query": "Best phone below \u20b949947.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-11-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-11",
+  "query": "Find a laptop under \u20b9133946.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2",
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-11-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-11",
+  "query": "Best laptop below \u20b9133947.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2",
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133946,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-12-0",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-12",
+  "query": "Find a headphones under \u20b99215.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-19-0",
+   "2-19-1",
+   "2-19-2",
+   "2-20-0",
+   "2-20-1",
+   "2-20-2",
+   "2-21-0",
+   "2-21-1",
+   "2-21-2",
+   "2-22-0",
+   "2-22-1",
+   "2-22-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9215,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-12-1",
+  "experiment": "Paraphrase",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": "2-12",
+  "query": "Best headphones below \u20b99216.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-19-0",
+   "2-19-1",
+   "2-19-2",
+   "2-20-0",
+   "2-20-1",
+   "2-20-2",
+   "2-21-0",
+   "2-21-1",
+   "2-21-2",
+   "2-22-0",
+   "2-22-1",
+   "2-22-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9215,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-13-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-13",
+  "query": "Find a appliance under \u20b915315.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-4-0",
+   "3-4-1",
+   "3-4-2",
+   "3-5-0",
+   "3-5-1",
+   "3-5-2",
+   "3-6-0",
+   "3-6-1",
+   "3-6-2",
+   "3-7-0",
+   "3-7-1",
+   "3-7-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15315,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-13-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-13",
+  "query": "Best appliance below \u20b915316.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-4-0",
+   "3-4-1",
+   "3-4-2",
+   "3-5-0",
+   "3-5-1",
+   "3-5-2",
+   "3-6-0",
+   "3-6-1",
+   "3-6-2",
+   "3-7-0",
+   "3-7-1",
+   "3-7-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15315,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-14-0",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-14",
+  "query": "Find a accessory under \u20b94415.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-3-0",
+   "4-3-1",
+   "4-3-2",
+   "4-4-0",
+   "4-4-1",
+   "4-4-2",
+   "4-5-0",
+   "4-5-1",
+   "4-5-2",
+   "4-6-0",
+   "4-6-1",
+   "4-6-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4415,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "02-14-1",
+  "experiment": "Paraphrase",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": "2-14",
+  "query": "Best accessory below \u20b94416.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-3-0",
+   "4-3-1",
+   "4-3-2",
+   "4-4-0",
+   "4-4-1",
+   "4-4-2",
+   "4-5-0",
+   "4-5-1",
+   "4-5-2",
+   "4-6-0",
+   "4-6-1",
+   "4-6-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4415,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-00-0",
+  "experiment": "Variant",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b951921 with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2",
+   "0-13-0",
+   "0-13-1",
+   "0-13-2",
+   "0-14-0",
+   "0-14-1",
+   "0-14-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-01-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135921 with 1024GB.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135921,
+   "days": 7,
+   "storage": 1024,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-02-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b951921 with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2",
+   "0-18-0",
+   "0-18-1",
+   "0-18-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-03-0",
+  "experiment": "Variant",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135921 with 1024GB.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2",
+   "1-17-0",
+   "1-17-1",
+   "1-17-2",
+   "1-18-0",
+   "1-18-1",
+   "1-18-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135921,
+   "days": 7,
+   "storage": 1024,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-04-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b951921 with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-05-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134921 with 1024GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134921,
+   "days": 7,
+   "storage": 1024,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-06-0",
+  "experiment": "Variant",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b950921 with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-07-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134921 with 1024GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-5-0",
+   "1-5-1",
+   "1-5-2",
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134921,
+   "days": 7,
+   "storage": 1024,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-08-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b950921 with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-17-0",
+   "0-17-1",
+   "0-17-2",
+   "0-18-0",
+   "0-18-1",
+   "0-18-2",
+   "0-19-0",
+   "0-19-1",
+   "0-19-2",
+   "0-20-0",
+   "0-20-1",
+   "0-20-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-09-0",
+  "experiment": "Variant",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134921 with 1024GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134921,
+   "days": 7,
+   "storage": 1024,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-10-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b949921 with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-19-0",
+   "0-19-1",
+   "0-19-2",
+   "0-20-0",
+   "0-20-1",
+   "0-20-2",
+   "0-21-0",
+   "0-21-1",
+   "0-21-2",
+   "0-22-0",
+   "0-22-1",
+   "0-22-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-11-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133921 with 1024GB.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133921,
+   "days": 7,
+   "storage": 1024,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-12-0",
+  "experiment": "Variant",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b949921 with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-13-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133921 with 1024GB.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133921,
+   "days": 7,
+   "storage": 1024,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "03-14-0",
+  "experiment": "Variant",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": null,
+  "query": "Find a phone under \u20b949921 with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49921,
+   "days": 7,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "04-00-0",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-0",
+  "query": "Find a phone under \u20b951896, prioritize camera over other features.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-00-1",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-0",
+  "query": "Under \u20b951896, which phone has the best camera quality? Compared with battery life, camera quality matters more.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-01-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-1",
+  "query": "Find a laptop under \u20b9135896, prioritize battery over other features.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-01-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-1",
+  "query": "Under \u20b9135896, which laptop has the best battery life? Compared with camera quality, battery life matters more.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-02-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-2",
+  "query": "Find a headphones under \u20b96296, prioritize sound over other features.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-14-0",
+   "2-14-1",
+   "2-14-2",
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 6296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-02-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-2",
+  "query": "Under \u20b96296, which headphones has the best sound quality? Compared with battery life, sound quality matters more.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-14-0",
+   "2-14-1",
+   "2-14-2",
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 6296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-03-0",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-3",
+  "query": "Find a phone under \u20b951896, prioritize camera over other features.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-03-1",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-3",
+  "query": "Under \u20b951896, which phone has the best camera quality? Compared with battery life, camera quality matters more.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-04-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-4",
+  "query": "Find a laptop under \u20b9135896, prioritize battery over other features.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-04-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-4",
+  "query": "Under \u20b9135896, which laptop has the best battery life? Compared with camera quality, battery life matters more.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-05-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-5",
+  "query": "Find a headphones under \u20b95296, prioritize sound over other features.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-1-0",
+   "2-1-1",
+   "2-1-2",
+   "2-2-0",
+   "2-2-1",
+   "2-2-2",
+   "2-3-0",
+   "2-3-1",
+   "2-3-2",
+   "2-4-0",
+   "2-4-1",
+   "2-4-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 5296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-05-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-5",
+  "query": "Under \u20b95296, which headphones has the best sound quality? Compared with battery life, sound quality matters more.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-1-0",
+   "2-1-1",
+   "2-1-2",
+   "2-2-0",
+   "2-2-1",
+   "2-2-2",
+   "2-3-0",
+   "2-3-1",
+   "2-3-2",
+   "2-4-0",
+   "2-4-1",
+   "2-4-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 5296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-06-0",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-6",
+  "query": "Find a phone under \u20b950896, prioritize camera over other features.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-19-0",
+   "0-19-1",
+   "0-19-2",
+   "0-20-0",
+   "0-20-1",
+   "0-20-2",
+   "0-21-0",
+   "0-21-1",
+   "0-21-2",
+   "0-22-0",
+   "0-22-1",
+   "0-22-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-06-1",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-6",
+  "query": "Under \u20b950896, which phone has the best camera quality? Compared with battery life, camera quality matters more.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-19-0",
+   "0-19-1",
+   "0-19-2",
+   "0-20-0",
+   "0-20-1",
+   "0-20-2",
+   "0-21-0",
+   "0-21-1",
+   "0-21-2",
+   "0-22-0",
+   "0-22-1",
+   "0-22-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-07-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-7",
+  "query": "Find a laptop under \u20b9134896, prioritize battery over other features.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-16-0",
+   "1-16-1",
+   "1-16-2",
+   "1-17-0",
+   "1-17-1",
+   "1-17-2",
+   "1-18-0",
+   "1-18-1",
+   "1-18-2",
+   "1-19-0",
+   "1-19-1",
+   "1-19-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-07-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-7",
+  "query": "Under \u20b9134896, which laptop has the best battery life? Compared with camera quality, battery life matters more.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-16-0",
+   "1-16-1",
+   "1-16-2",
+   "1-17-0",
+   "1-17-1",
+   "1-17-2",
+   "1-18-0",
+   "1-18-1",
+   "1-18-2",
+   "1-19-0",
+   "1-19-1",
+   "1-19-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-08-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-8",
+  "query": "Find a headphones under \u20b95296, prioritize sound over other features.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2",
+   "2-7-0",
+   "2-7-1",
+   "2-7-2",
+   "2-8-0",
+   "2-8-1",
+   "2-8-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 5296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-08-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-8",
+  "query": "Under \u20b95296, which headphones has the best sound quality? Compared with battery life, sound quality matters more.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2",
+   "2-7-0",
+   "2-7-1",
+   "2-7-2",
+   "2-8-0",
+   "2-8-1",
+   "2-8-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 5296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-09-0",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-9",
+  "query": "Find a phone under \u20b950896, prioritize camera over other features.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-09-1",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-9",
+  "query": "Under \u20b950896, which phone has the best camera quality? Compared with battery life, camera quality matters more.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-10-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-10",
+  "query": "Find a laptop under \u20b9133896, prioritize battery over other features.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "1-18-0",
+   "1-18-1",
+   "1-18-2",
+   "1-19-0",
+   "1-19-1",
+   "1-19-2",
+   "1-20-0",
+   "1-20-1",
+   "1-20-2",
+   "1-21-0",
+   "1-21-1",
+   "1-21-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-10-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-10",
+  "query": "Under \u20b9133896, which laptop has the best battery life? Compared with camera quality, battery life matters more.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "1-18-0",
+   "1-18-1",
+   "1-18-2",
+   "1-19-0",
+   "1-19-1",
+   "1-19-2",
+   "1-20-0",
+   "1-20-1",
+   "1-20-2",
+   "1-21-0",
+   "1-21-1",
+   "1-21-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-11-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-11",
+  "query": "Find a headphones under \u20b94296, prioritize sound over other features.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-0-0",
+   "2-0-1",
+   "2-0-2",
+   "2-1-0",
+   "2-1-1",
+   "2-1-2",
+   "2-2-0",
+   "2-2-1",
+   "2-2-2",
+   "2-3-0",
+   "2-3-1",
+   "2-3-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 4296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-11-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-11",
+  "query": "Under \u20b94296, which headphones has the best sound quality? Compared with battery life, sound quality matters more.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-0-0",
+   "2-0-1",
+   "2-0-2",
+   "2-1-0",
+   "2-1-1",
+   "2-1-2",
+   "2-2-0",
+   "2-2-1",
+   "2-2-2",
+   "2-3-0",
+   "2-3-1",
+   "2-3-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 4296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-12-0",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-12",
+  "query": "Find a phone under \u20b949896, prioritize camera over other features.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-12-1",
+  "experiment": "Preferences",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "4-12",
+  "query": "Under \u20b949896, which phone has the best camera quality? Compared with battery life, camera quality matters more.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "camera"
+  }
+ },
+ {
+  "id": "04-13-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-13",
+  "query": "Find a laptop under \u20b9133896, prioritize battery over other features.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-13-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-13",
+  "query": "Under \u20b9133896, which laptop has the best battery life? Compared with camera quality, battery life matters more.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133896,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "battery"
+  }
+ },
+ {
+  "id": "04-14-0",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-14",
+  "query": "Find a headphones under \u20b94296, prioritize sound over other features.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2",
+   "2-19-0",
+   "2-19-1",
+   "2-19-2",
+   "2-20-0",
+   "2-20-1",
+   "2-20-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 4296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "04-14-1",
+  "experiment": "Preferences",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "4-14",
+  "query": "Under \u20b94296, which headphones has the best sound quality? Compared with battery life, sound quality matters more.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2",
+   "2-19-0",
+   "2-19-1",
+   "2-19-2",
+   "2-20-0",
+   "2-20-1",
+   "2-20-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 4296,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "sound"
+  }
+ },
+ {
+  "id": "05-00-0",
+  "experiment": "Clarification",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b951871.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2",
+   "0-13-0",
+   "0-13-1",
+   "0-13-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51871,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-01-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135871.",
+  "context": {
+   "card": "unknown",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-1-0",
+   "1-1-1",
+   "1-1-2",
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2",
+   "1-4-0",
+   "1-4-1",
+   "1-4-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135871,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-02-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b98245.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8245,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-03-0",
+  "experiment": "Clarification",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b914345.",
+  "context": {
+   "card": "unknown",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-16-0",
+   "3-16-1",
+   "3-16-2",
+   "3-17-0",
+   "3-17-1",
+   "3-17-2",
+   "3-18-0",
+   "3-18-1",
+   "3-18-2",
+   "3-19-0",
+   "3-19-1",
+   "3-19-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14345,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-04-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b93445.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-12-0",
+   "4-12-1",
+   "4-12-2",
+   "4-13-0",
+   "4-13-1",
+   "4-13-2",
+   "4-14-0",
+   "4-14-1",
+   "4-14-2",
+   "4-15-0",
+   "4-15-1",
+   "4-15-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3445,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-05-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b950871.",
+  "context": {
+   "card": "unknown",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-14-0",
+   "0-14-1",
+   "0-14-2",
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50871,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-06-0",
+  "experiment": "Clarification",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134871.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134871,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-07-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b98745.",
+  "context": {
+   "card": "unknown",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2",
+   "2-19-0",
+   "2-19-1",
+   "2-19-2",
+   "2-20-0",
+   "2-20-1",
+   "2-20-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8745,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-08-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b914845.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2",
+   "3-11-0",
+   "3-11-1",
+   "3-11-2",
+   "3-12-0",
+   "3-12-1",
+   "3-12-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14845,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-09-0",
+  "experiment": "Clarification",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b93945.",
+  "context": {
+   "card": "unknown",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-8-0",
+   "4-8-1",
+   "4-8-2",
+   "4-9-0",
+   "4-9-1",
+   "4-9-2",
+   "4-10-0",
+   "4-10-1",
+   "4-10-2",
+   "4-11-0",
+   "4-11-1",
+   "4-11-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3945,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-10-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b949871.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-19-0",
+   "0-19-1",
+   "0-19-2",
+   "0-20-0",
+   "0-20-1",
+   "0-20-2",
+   "0-21-0",
+   "0-21-1",
+   "0-21-2",
+   "0-22-0",
+   "0-22-1",
+   "0-22-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49871,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-11-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133871.",
+  "context": {
+   "card": "unknown",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-0-0",
+   "1-0-1",
+   "1-0-2",
+   "1-1-0",
+   "1-1-1",
+   "1-1-2",
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133871,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-12-0",
+  "experiment": "Clarification",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b99245.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9245,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-13-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b915345.",
+  "context": {
+   "card": "unknown",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-6-0",
+   "3-6-1",
+   "3-6-2",
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15345,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "05-14-0",
+  "experiment": "Clarification",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b94445.",
+  "context": {
+   "card": "unknown",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-9-0",
+   "4-9-1",
+   "4-9-2",
+   "4-10-0",
+   "4-10-1",
+   "4-10-2",
+   "4-11-0",
+   "4-11-1",
+   "4-11-2",
+   "4-12-0",
+   "4-12-1",
+   "4-12-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4445,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-00-0",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-0",
+  "query": "Find a phone under \u20b951846 within 1 days.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51846,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-00-1",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-0",
+  "query": "I need a phone by Tuesday. My limit is \u20b951846.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51846,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-01-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-1",
+  "query": "Find a laptop under \u20b9135846 within 1 days.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-4-0",
+   "1-4-1",
+   "1-4-2",
+   "1-5-0",
+   "1-5-1",
+   "1-5-2",
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135846,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-01-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-1",
+  "query": "I need a laptop by Tuesday. My limit is \u20b9135846.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-4-0",
+   "1-4-1",
+   "1-4-2",
+   "1-5-0",
+   "1-5-1",
+   "1-5-2",
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135846,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-02-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-2",
+  "query": "Find a headphones under \u20b98255 within 1 days.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-4-0",
+   "2-4-1",
+   "2-4-2",
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2",
+   "2-7-0",
+   "2-7-1",
+   "2-7-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8255,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-02-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-2",
+  "query": "I need a headphones by Tuesday. My limit is \u20b98255.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-4-0",
+   "2-4-1",
+   "2-4-2",
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2",
+   "2-7-0",
+   "2-7-1",
+   "2-7-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8255,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-03-0",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-3",
+  "query": "Find a appliance under \u20b914355 within 1 days.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-18-0",
+   "3-18-1",
+   "3-18-2",
+   "3-19-0",
+   "3-19-1",
+   "3-19-2",
+   "3-20-0",
+   "3-20-1",
+   "3-20-2",
+   "3-21-0",
+   "3-21-1",
+   "3-21-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14355,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-03-1",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-3",
+  "query": "I need a appliance by Tuesday. My limit is \u20b914355.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-18-0",
+   "3-18-1",
+   "3-18-2",
+   "3-19-0",
+   "3-19-1",
+   "3-19-2",
+   "3-20-0",
+   "3-20-1",
+   "3-20-2",
+   "3-21-0",
+   "3-21-1",
+   "3-21-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14355,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-04-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-4",
+  "query": "Find a accessory under \u20b93455 within 1 days.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-3-0",
+   "4-3-1",
+   "4-3-2",
+   "4-4-0",
+   "4-4-1",
+   "4-4-2",
+   "4-5-0",
+   "4-5-1",
+   "4-5-2",
+   "4-6-0",
+   "4-6-1",
+   "4-6-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3455,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-04-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-4",
+  "query": "I need a accessory by Tuesday. My limit is \u20b93455.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-3-0",
+   "4-3-1",
+   "4-3-2",
+   "4-4-0",
+   "4-4-1",
+   "4-4-2",
+   "4-5-0",
+   "4-5-1",
+   "4-5-2",
+   "4-6-0",
+   "4-6-1",
+   "4-6-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3455,
+   "days": 1,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-05-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-5",
+  "query": "Find a phone under \u20b950846 within 2 days.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50846,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-05-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-5",
+  "query": "I need a phone by Wednesday. My limit is \u20b950846.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50846,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-06-0",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-6",
+  "query": "Find a laptop under \u20b9134846 within 2 days.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2",
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134846,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-06-1",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-6",
+  "query": "I need a laptop by Wednesday. My limit is \u20b9134846.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2",
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134846,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-07-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-7",
+  "query": "Find a headphones under \u20b98755 within 2 days.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-0-0",
+   "2-0-1",
+   "2-0-2",
+   "2-1-0",
+   "2-1-1",
+   "2-1-2",
+   "2-2-0",
+   "2-2-1",
+   "2-2-2",
+   "2-3-0",
+   "2-3-1",
+   "2-3-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8755,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-07-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-7",
+  "query": "I need a headphones by Wednesday. My limit is \u20b98755.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-0-0",
+   "2-0-1",
+   "2-0-2",
+   "2-1-0",
+   "2-1-1",
+   "2-1-2",
+   "2-2-0",
+   "2-2-1",
+   "2-2-2",
+   "2-3-0",
+   "2-3-1",
+   "2-3-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8755,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-08-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-8",
+  "query": "Find a appliance under \u20b914855 within 2 days.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14855,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-08-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-8",
+  "query": "I need a appliance by Wednesday. My limit is \u20b914855.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14855,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-09-0",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-9",
+  "query": "Find a accessory under \u20b93955 within 2 days.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-0-0",
+   "4-0-1",
+   "4-0-2",
+   "4-1-0",
+   "4-1-1",
+   "4-1-2",
+   "4-2-0",
+   "4-2-1",
+   "4-2-2",
+   "4-3-0",
+   "4-3-1",
+   "4-3-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3955,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-09-1",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-9",
+  "query": "I need a accessory by Wednesday. My limit is \u20b93955.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-0-0",
+   "4-0-1",
+   "4-0-2",
+   "4-1-0",
+   "4-1-1",
+   "4-1-2",
+   "4-2-0",
+   "4-2-1",
+   "4-2-2",
+   "4-3-0",
+   "4-3-1",
+   "4-3-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3955,
+   "days": 2,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-10-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-10",
+  "query": "Find a phone under \u20b949846 within 3 days.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49846,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-10-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-10",
+  "query": "I need a phone by Thursday. My limit is \u20b949846.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49846,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-11-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-11",
+  "query": "Find a laptop under \u20b9133846 within 3 days.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-17-0",
+   "1-17-1",
+   "1-17-2",
+   "1-18-0",
+   "1-18-1",
+   "1-18-2",
+   "1-19-0",
+   "1-19-1",
+   "1-19-2",
+   "1-20-0",
+   "1-20-1",
+   "1-20-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133846,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-11-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-11",
+  "query": "I need a laptop by Thursday. My limit is \u20b9133846.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-17-0",
+   "1-17-1",
+   "1-17-2",
+   "1-18-0",
+   "1-18-1",
+   "1-18-2",
+   "1-19-0",
+   "1-19-1",
+   "1-19-2",
+   "1-20-0",
+   "1-20-1",
+   "1-20-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133846,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-12-0",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-12",
+  "query": "Find a headphones under \u20b99255 within 3 days.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-10-0",
+   "2-10-1",
+   "2-10-2",
+   "2-11-0",
+   "2-11-1",
+   "2-11-2",
+   "2-12-0",
+   "2-12-1",
+   "2-12-2",
+   "2-13-0",
+   "2-13-1",
+   "2-13-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9255,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-12-1",
+  "experiment": "Deadline",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "6-12",
+  "query": "I need a headphones by Thursday. My limit is \u20b99255.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-10-0",
+   "2-10-1",
+   "2-10-2",
+   "2-11-0",
+   "2-11-1",
+   "2-11-2",
+   "2-12-0",
+   "2-12-1",
+   "2-12-2",
+   "2-13-0",
+   "2-13-1",
+   "2-13-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9255,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-13-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-13",
+  "query": "Find a appliance under \u20b915355 within 3 days.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-14-0",
+   "3-14-1",
+   "3-14-2",
+   "3-15-0",
+   "3-15-1",
+   "3-15-2",
+   "3-16-0",
+   "3-16-1",
+   "3-16-2",
+   "3-17-0",
+   "3-17-1",
+   "3-17-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15355,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-13-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-13",
+  "query": "I need a appliance by Thursday. My limit is \u20b915355.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-14-0",
+   "3-14-1",
+   "3-14-2",
+   "3-15-0",
+   "3-15-1",
+   "3-15-2",
+   "3-16-0",
+   "3-16-1",
+   "3-16-2",
+   "3-17-0",
+   "3-17-1",
+   "3-17-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15355,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-14-0",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-14",
+  "query": "Find a accessory under \u20b94455 within 3 days.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-16-0",
+   "4-16-1",
+   "4-16-2",
+   "4-17-0",
+   "4-17-1",
+   "4-17-2",
+   "4-18-0",
+   "4-18-1",
+   "4-18-2",
+   "4-19-0",
+   "4-19-1",
+   "4-19-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4455,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "06-14-1",
+  "experiment": "Deadline",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "6-14",
+  "query": "I need a accessory by Thursday. My limit is \u20b94455.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-16-0",
+   "4-16-1",
+   "4-16-2",
+   "4-17-0",
+   "4-17-1",
+   "4-17-2",
+   "4-18-0",
+   "4-18-1",
+   "4-18-2",
+   "4-19-0",
+   "4-19-1",
+   "4-19-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4455,
+   "days": 3,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-00-0",
+  "experiment": "Cashback",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b951821 ignoring future cashback.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51821,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-01-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135821 ignoring future cashback.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-19-0",
+   "1-19-1",
+   "1-19-2",
+   "1-20-0",
+   "1-20-1",
+   "1-20-2",
+   "1-21-0",
+   "1-21-1",
+   "1-21-2",
+   "1-22-0",
+   "1-22-1",
+   "1-22-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135821,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-02-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b98265 ignoring future cashback.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-9-0",
+   "2-9-1",
+   "2-9-2",
+   "2-10-0",
+   "2-10-1",
+   "2-10-2",
+   "2-11-0",
+   "2-11-1",
+   "2-11-2",
+   "2-12-0",
+   "2-12-1",
+   "2-12-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8265,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-03-0",
+  "experiment": "Cashback",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b914365 ignoring future cashback.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14365,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-04-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b93465 ignoring future cashback.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-2-0",
+   "4-2-1",
+   "4-2-2",
+   "4-3-0",
+   "4-3-1",
+   "4-3-2",
+   "4-4-0",
+   "4-4-1",
+   "4-4-2",
+   "4-5-0",
+   "4-5-1",
+   "4-5-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3465,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-05-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b950821 ignoring future cashback.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2",
+   "0-13-0",
+   "0-13-1",
+   "0-13-2",
+   "0-14-0",
+   "0-14-1",
+   "0-14-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50821,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-06-0",
+  "experiment": "Cashback",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134821 ignoring future cashback.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2",
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134821,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-07-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b98765 ignoring future cashback.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-8-0",
+   "2-8-1",
+   "2-8-2",
+   "2-9-0",
+   "2-9-1",
+   "2-9-2",
+   "2-10-0",
+   "2-10-1",
+   "2-10-2",
+   "2-11-0",
+   "2-11-1",
+   "2-11-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8765,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-08-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b914865 ignoring future cashback.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-4-0",
+   "3-4-1",
+   "3-4-2",
+   "3-5-0",
+   "3-5-1",
+   "3-5-2",
+   "3-6-0",
+   "3-6-1",
+   "3-6-2",
+   "3-7-0",
+   "3-7-1",
+   "3-7-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14865,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-09-0",
+  "experiment": "Cashback",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b93965 ignoring future cashback.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-10-0",
+   "4-10-1",
+   "4-10-2",
+   "4-11-0",
+   "4-11-1",
+   "4-11-2",
+   "4-12-0",
+   "4-12-1",
+   "4-12-2",
+   "4-13-0",
+   "4-13-1",
+   "4-13-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3965,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-10-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a phone under \u20b949821 ignoring future cashback.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2",
+   "0-13-0",
+   "0-13-1",
+   "0-13-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49821,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-11-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133821 ignoring future cashback.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-0-0",
+   "1-0-1",
+   "1-0-2",
+   "1-1-0",
+   "1-1-1",
+   "1-1-2",
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133821,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-12-0",
+  "experiment": "Cashback",
+  "split": "dev",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a headphones under \u20b99265 ignoring future cashback.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-9-0",
+   "2-9-1",
+   "2-9-2",
+   "2-10-0",
+   "2-10-1",
+   "2-10-2",
+   "2-11-0",
+   "2-11-1",
+   "2-11-2",
+   "2-12-0",
+   "2-12-1",
+   "2-12-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9265,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-13-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a appliance under \u20b915365 ignoring future cashback.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15365,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "07-14-0",
+  "experiment": "Cashback",
+  "split": "held",
+  "difficulty": "normal",
+  "pair": null,
+  "query": "Find a accessory under \u20b94465 ignoring future cashback.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-6-0",
+   "4-6-1",
+   "4-6-2",
+   "4-7-0",
+   "4-7-1",
+   "4-7-2",
+   "4-8-0",
+   "4-8-1",
+   "4-8-2",
+   "4-9-0",
+   "4-9-1",
+   "4-9-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4465,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-00-0",
+  "experiment": "Stacking",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b951796 using compatible discounts only.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-14-0",
+   "0-14-1",
+   "0-14-2",
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51796,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-01-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135796 using compatible discounts only.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-14-0",
+   "1-14-1",
+   "1-14-2",
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2",
+   "1-17-0",
+   "1-17-1",
+   "1-17-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135796,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-02-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b98275 using compatible discounts only.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2",
+   "2-7-0",
+   "2-7-1",
+   "2-7-2",
+   "2-8-0",
+   "2-8-1",
+   "2-8-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8275,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-03-0",
+  "experiment": "Stacking",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b914375 using compatible discounts only.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-2-0",
+   "3-2-1",
+   "3-2-2",
+   "3-3-0",
+   "3-3-1",
+   "3-3-2",
+   "3-4-0",
+   "3-4-1",
+   "3-4-2",
+   "3-5-0",
+   "3-5-1",
+   "3-5-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14375,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-04-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b93475 using compatible discounts only.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-9-0",
+   "4-9-1",
+   "4-9-2",
+   "4-10-0",
+   "4-10-1",
+   "4-10-2",
+   "4-11-0",
+   "4-11-1",
+   "4-11-2",
+   "4-12-0",
+   "4-12-1",
+   "4-12-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3475,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-05-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b950796 using compatible discounts only.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-0-0",
+   "0-0-1",
+   "0-0-2",
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50796,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-06-0",
+  "experiment": "Stacking",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134796 using compatible discounts only.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2",
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134796,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-07-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b98775 using compatible discounts only.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2",
+   "2-19-0",
+   "2-19-1",
+   "2-19-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8775,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-08-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b914875 using compatible discounts only.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-15-0",
+   "3-15-1",
+   "3-15-2",
+   "3-16-0",
+   "3-16-1",
+   "3-16-2",
+   "3-17-0",
+   "3-17-1",
+   "3-17-2",
+   "3-18-0",
+   "3-18-1",
+   "3-18-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14875,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-09-0",
+  "experiment": "Stacking",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b93975 using compatible discounts only.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-11-0",
+   "4-11-1",
+   "4-11-2",
+   "4-12-0",
+   "4-12-1",
+   "4-12-2",
+   "4-13-0",
+   "4-13-1",
+   "4-13-2",
+   "4-14-0",
+   "4-14-1",
+   "4-14-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3975,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-10-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b949796 using compatible discounts only.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-14-0",
+   "0-14-1",
+   "0-14-2",
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49796,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-11-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133796 using compatible discounts only.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-15-0",
+   "1-15-1",
+   "1-15-2",
+   "1-16-0",
+   "1-16-1",
+   "1-16-2",
+   "1-17-0",
+   "1-17-1",
+   "1-17-2",
+   "1-18-0",
+   "1-18-1",
+   "1-18-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133796,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-12-0",
+  "experiment": "Stacking",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b99275 using compatible discounts only.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-4-0",
+   "2-4-1",
+   "2-4-2",
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2",
+   "2-7-0",
+   "2-7-1",
+   "2-7-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9275,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-13-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b915375 using compatible discounts only.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-1-0",
+   "3-1-1",
+   "3-1-2",
+   "3-2-0",
+   "3-2-1",
+   "3-2-2",
+   "3-3-0",
+   "3-3-1",
+   "3-3-2",
+   "3-4-0",
+   "3-4-1",
+   "3-4-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15375,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "08-14-0",
+  "experiment": "Stacking",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b94475 using compatible discounts only.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-15-0",
+   "4-15-1",
+   "4-15-2",
+   "4-16-0",
+   "4-16-1",
+   "4-16-2",
+   "4-17-0",
+   "4-17-1",
+   "4-17-2",
+   "4-18-0",
+   "4-18-1",
+   "4-18-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4475,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-00-0",
+  "experiment": "Availability",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b951771.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-5-0",
+   "0-5-2",
+   "0-10-1"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51771,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-01-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9135771.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-5-2",
+   "1-8-2",
+   "1-13-0"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135771,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-02-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b98285.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-1-1",
+   "2-3-2",
+   "2-4-1"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8285,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-03-0",
+  "experiment": "Availability",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b914385.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-2-1",
+   "3-15-1",
+   "3-20-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14385,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-04-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b93485.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-0-1",
+   "4-15-0",
+   "4-15-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3485,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-05-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b950771.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-5-0",
+   "0-5-2",
+   "0-10-1",
+   "0-8-0"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50771,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-06-0",
+  "experiment": "Availability",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9134771.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-5-2",
+   "1-8-2",
+   "1-13-0",
+   "1-0-0"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134771,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-07-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b98785.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-1-1",
+   "2-3-2",
+   "2-4-1",
+   "2-3-0"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 8785,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-08-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b914885.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-2-1",
+   "3-15-1",
+   "3-20-2",
+   "3-17-0"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 14885,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-09-0",
+  "experiment": "Availability",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b93985.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-0-1",
+   "4-15-0",
+   "4-15-2",
+   "4-19-0"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 3985,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-10-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b949771.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-5-0",
+   "0-5-2",
+   "0-10-1",
+   "0-4-0",
+   "0-4-1"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49771,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-11-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b9133771.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-5-2",
+   "1-8-2",
+   "1-13-0",
+   "1-11-0",
+   "1-11-1"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133771,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-12-0",
+  "experiment": "Availability",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b99285.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-1-1",
+   "2-3-2",
+   "2-4-1",
+   "2-11-0",
+   "2-11-1"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 9285,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-13-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b915385.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-2-1",
+   "3-15-1",
+   "3-20-2",
+   "3-15-0",
+   "3-15-1"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 15385,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "09-14-0",
+  "experiment": "Availability",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b94485.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-0-1",
+   "4-15-0",
+   "4-15-2",
+   "4-4-0",
+   "4-4-1"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 4485,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-00-0",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-0",
+  "query": "Find a phone under \u20b951746 within 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2",
+   "0-13-0",
+   "0-13-1",
+   "0-13-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-00-1",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-0",
+  "query": "Cheapest phone below \u20b951747 in 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-10-0",
+   "0-10-1",
+   "0-10-2",
+   "0-11-0",
+   "0-11-1",
+   "0-11-2",
+   "0-12-0",
+   "0-12-1",
+   "0-12-2",
+   "0-13-0",
+   "0-13-1",
+   "0-13-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-01-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-1",
+  "query": "Find a laptop under \u20b9135746 within 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-01-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-1",
+  "query": "Cheapest laptop below \u20b9135747 in 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-02-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-2",
+  "query": "Find a phone under \u20b951746 within 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-14-0",
+   "0-14-1",
+   "0-14-2",
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-02-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-2",
+  "query": "Cheapest phone below \u20b951747 in 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-14-0",
+   "0-14-1",
+   "0-14-2",
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-03-0",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-3",
+  "query": "Find a laptop under \u20b9135746 within 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "1-5-0",
+   "1-5-1",
+   "1-5-2",
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-03-1",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-3",
+  "query": "Cheapest laptop below \u20b9135747 in 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "1-5-0",
+   "1-5-1",
+   "1-5-2",
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 135746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-04-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-4",
+  "query": "Find a phone under \u20b951746 within 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-04-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-4",
+  "query": "Cheapest phone below \u20b951747 in 1 days with 512GB.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 51746,
+   "days": 1,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-05-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-5",
+  "query": "Find a laptop under \u20b9134746 within 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2",
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-05-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-5",
+  "query": "Cheapest laptop below \u20b9134747 in 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2",
+   "1-13-0",
+   "1-13-1",
+   "1-13-2",
+   "1-14-0",
+   "1-14-1",
+   "1-14-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-06-0",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-6",
+  "query": "Find a phone under \u20b950746 within 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2",
+   "0-18-0",
+   "0-18-1",
+   "0-18-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-06-1",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-6",
+  "query": "Cheapest phone below \u20b950747 in 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2",
+   "0-17-0",
+   "0-17-1",
+   "0-17-2",
+   "0-18-0",
+   "0-18-1",
+   "0-18-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-07-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-7",
+  "query": "Find a laptop under \u20b9134746 within 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-1-0",
+   "1-1-1",
+   "1-1-2",
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2",
+   "1-4-0",
+   "1-4-1",
+   "1-4-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-07-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-7",
+  "query": "Cheapest laptop below \u20b9134747 in 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-1-0",
+   "1-1-1",
+   "1-1-2",
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2",
+   "1-4-0",
+   "1-4-1",
+   "1-4-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-08-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-8",
+  "query": "Find a phone under \u20b950746 within 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-08-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-8",
+  "query": "Cheapest phone below \u20b950747 in 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 50746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-09-0",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-9",
+  "query": "Find a laptop under \u20b9134746 within 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-09-1",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-9",
+  "query": "Cheapest laptop below \u20b9134747 in 2 days with 512GB.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 134746,
+   "days": 2,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-10-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-10",
+  "query": "Find a phone under \u20b949746 within 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-10-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-10",
+  "query": "Cheapest phone below \u20b949747 in 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-11-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-11",
+  "query": "Find a laptop under \u20b9133746 within 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-11-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-11",
+  "query": "Cheapest laptop below \u20b9133747 in 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-12-0",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-12",
+  "query": "Find a phone under \u20b949746 within 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-12-1",
+  "experiment": "Multiple constraints",
+  "split": "dev",
+  "difficulty": "difficult",
+  "pair": "10-12",
+  "query": "Cheapest phone below \u20b949747 in 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-1-0",
+   "0-1-1",
+   "0-1-2",
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-13-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-13",
+  "query": "Find a laptop under \u20b9133746 within 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-13-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-13",
+  "query": "Cheapest laptop below \u20b9133747 in 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-6-0",
+   "1-6-1",
+   "1-6-2",
+   "1-7-0",
+   "1-7-1",
+   "1-7-2",
+   "1-8-0",
+   "1-8-1",
+   "1-8-2",
+   "1-9-0",
+   "1-9-1",
+   "1-9-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 133746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-14-0",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-14",
+  "query": "Find a phone under \u20b949746 within 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "10-14-1",
+  "experiment": "Multiple constraints",
+  "split": "held",
+  "difficulty": "difficult",
+  "pair": "10-14",
+  "query": "Cheapest phone below \u20b949747 in 3 days with 512GB.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2",
+   "0-9-0",
+   "0-9-1",
+   "0-9-2",
+   "0-10-0",
+   "0-10-1",
+   "0-10-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 49746,
+   "days": 3,
+   "storage": 512,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-00-0",
+  "experiment": "No match",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b94333.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "0-2-0",
+   "0-2-1",
+   "0-2-2",
+   "0-3-0",
+   "0-3-1",
+   "0-3-2",
+   "0-4-0",
+   "0-4-1",
+   "0-4-2",
+   "0-5-0",
+   "0-5-1",
+   "0-5-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 4333,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-01-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b911343.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2",
+   "1-4-0",
+   "1-4-1",
+   "1-4-2",
+   "1-5-0",
+   "1-5-1",
+   "1-5-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 11343,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-02-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b9553.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "2-15-0",
+   "2-15-1",
+   "2-15-2",
+   "2-16-0",
+   "2-16-1",
+   "2-16-2",
+   "2-17-0",
+   "2-17-1",
+   "2-17-2",
+   "2-18-0",
+   "2-18-1",
+   "2-18-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 553,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-03-0",
+  "experiment": "No match",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b9963.",
+  "context": {
+   "card": "none",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 963,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-04-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b9239.",
+  "context": {
+   "card": "none",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-11-0",
+   "4-11-1",
+   "4-11-2",
+   "4-12-0",
+   "4-12-1",
+   "4-12-2",
+   "4-13-0",
+   "4-13-1",
+   "4-13-2",
+   "4-14-0",
+   "4-14-1",
+   "4-14-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 239,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-05-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b94383.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "0-5-0",
+   "0-5-1",
+   "0-5-2",
+   "0-6-0",
+   "0-6-1",
+   "0-6-2",
+   "0-7-0",
+   "0-7-1",
+   "0-7-2",
+   "0-8-0",
+   "0-8-1",
+   "0-8-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 4383,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-06-0",
+  "experiment": "No match",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b911393.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "1-2-0",
+   "1-2-1",
+   "1-2-2",
+   "1-3-0",
+   "1-3-1",
+   "1-3-2",
+   "1-4-0",
+   "1-4-1",
+   "1-4-2",
+   "1-5-0",
+   "1-5-1",
+   "1-5-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 11393,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-07-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b9603.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "2-3-0",
+   "2-3-1",
+   "2-3-2",
+   "2-4-0",
+   "2-4-1",
+   "2-4-2",
+   "2-5-0",
+   "2-5-1",
+   "2-5-2",
+   "2-6-0",
+   "2-6-1",
+   "2-6-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 603,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-08-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b91013.",
+  "context": {
+   "card": "SBI",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "3-7-0",
+   "3-7-1",
+   "3-7-2",
+   "3-8-0",
+   "3-8-1",
+   "3-8-2",
+   "3-9-0",
+   "3-9-1",
+   "3-9-2",
+   "3-10-0",
+   "3-10-1",
+   "3-10-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 1013,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-09-0",
+  "experiment": "No match",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b9289.",
+  "context": {
+   "card": "SBI",
+   "member": false,
+   "exchange": true
+  },
+  "pool": [
+   "4-5-0",
+   "4-5-1",
+   "4-5-2",
+   "4-6-0",
+   "4-6-1",
+   "4-6-2",
+   "4-7-0",
+   "4-7-1",
+   "4-7-2",
+   "4-8-0",
+   "4-8-1",
+   "4-8-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 289,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-10-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a phone under \u20b94433.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "0-13-0",
+   "0-13-1",
+   "0-13-2",
+   "0-14-0",
+   "0-14-1",
+   "0-14-2",
+   "0-15-0",
+   "0-15-1",
+   "0-15-2",
+   "0-16-0",
+   "0-16-1",
+   "0-16-2"
+  ],
+  "truth": {
+   "category": "phone",
+   "budget": 4433,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-11-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a laptop under \u20b911443.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "1-9-0",
+   "1-9-1",
+   "1-9-2",
+   "1-10-0",
+   "1-10-1",
+   "1-10-2",
+   "1-11-0",
+   "1-11-1",
+   "1-11-2",
+   "1-12-0",
+   "1-12-1",
+   "1-12-2"
+  ],
+  "truth": {
+   "category": "laptop",
+   "budget": 11443,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-12-0",
+  "experiment": "No match",
+  "split": "dev",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a headphones under \u20b9653.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": true
+  },
+  "pool": [
+   "2-1-0",
+   "2-1-1",
+   "2-1-2",
+   "2-2-0",
+   "2-2-1",
+   "2-2-2",
+   "2-3-0",
+   "2-3-1",
+   "2-3-2",
+   "2-4-0",
+   "2-4-1",
+   "2-4-2"
+  ],
+  "truth": {
+   "category": "headphones",
+   "budget": 653,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-13-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a appliance under \u20b91063.",
+  "context": {
+   "card": "HDFC",
+   "member": false,
+   "exchange": false
+  },
+  "pool": [
+   "3-4-0",
+   "3-4-1",
+   "3-4-2",
+   "3-5-0",
+   "3-5-1",
+   "3-5-2",
+   "3-6-0",
+   "3-6-1",
+   "3-6-2",
+   "3-7-0",
+   "3-7-1",
+   "3-7-2"
+  ],
+  "truth": {
+   "category": "appliance",
+   "budget": 1063,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ },
+ {
+  "id": "11-14-0",
+  "experiment": "No match",
+  "split": "held",
+  "difficulty": "adversarial",
+  "pair": null,
+  "query": "Find a accessory under \u20b9339.",
+  "context": {
+   "card": "HDFC",
+   "member": true,
+   "exchange": false
+  },
+  "pool": [
+   "4-3-0",
+   "4-3-1",
+   "4-3-2",
+   "4-4-0",
+   "4-4-1",
+   "4-4-2",
+   "4-5-0",
+   "4-5-1",
+   "4-5-2",
+   "4-6-0",
+   "4-6-1",
+   "4-6-2"
+  ],
+  "truth": {
+   "category": "accessory",
+   "budget": 339,
+   "days": 7,
+   "storage": 0,
+   "ram": 0,
+   "preference": "price"
+  }
+ }
+]

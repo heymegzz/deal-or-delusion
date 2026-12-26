@@ -1,0 +1,25 @@
+name: Test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: pip install -r requirements.txt
+      - run: npm ci
+      - run: npm run build
+      - run: python generate.py
+      - run: git diff --exit-code cases.json offers.json
+      - run: python -m pytest
+      - run: python benchmark.py
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - run: docker build -t experiment .
